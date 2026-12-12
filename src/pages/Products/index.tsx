@@ -5,8 +5,6 @@ import Table from "../../components/table/Table";
 import { products } from "../../data/products";
 import type { Product, ProductStatus } from "../../data/products";
 
-
-
 type ProductForm = {
   name: string;
   category: string;
