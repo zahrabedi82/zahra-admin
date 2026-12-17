@@ -60,12 +60,14 @@ Build for production:
 npm run build
 ```
 
+
 ## Live Preview
 
 Check out the deployed application:
 
 https://zahra-admin-477w.vercel.app/
 
+![ZahraAdmin Dashboard](./screenshots/picture.png.webp)
 ---
 
 **Developed by Zahra Abedi**
