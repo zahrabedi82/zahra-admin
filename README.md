@@ -1,34 +1,41 @@
 # ZahraAdmin – Admin Dashboard
 
-A responsive admin dashboard built with **React, TypeScript, and Tailwind CSS**.
+A modern and responsive admin dashboard built with **React, TypeScript, and Tailwind CSS**.
 
-🔗 **Live Demo:** https://zahra-admin-477w.vercel.app/
+Manage users, products, and orders through a clean interface with interactive data visualization.
 
-## Overview
+## 🚀 Live Demo
 
-ZahraAdmin is a modern admin dashboard designed to provide a clear and organized interface for managing business data, products, users, and orders.
+**[View Live Demo](https://zahra-admin-477w.vercel.app/)**
 
-## Features
+## 📸 Dashboard Preview
 
-- **Dashboard:** Overview cards, monthly revenue chart, and recent orders.
-- **User Management:** Search, add, edit, and delete users.
-- **Product Management:** Add, edit, delete, search, sort, filter, and paginate products.
-- **Orders:** Dedicated order management page.
-- **Settings:** Customizable dashboard settings.
-- **Responsive Layout:** Adaptable interface for different screen sizes.
-- **Local Storage:** Persistent storage for supported application data.
+![ZahraAdmin Dashboard](./screenshots/picture.png.webp)
 
-## Tech Stack
+## ✨ Features
 
-- React
-- TypeScript
-- Tailwind CSS
+- **Dashboard Overview:** Summary cards, monthly revenue chart, and recent orders.
+- **User Management:** Add, edit, delete, and search users.
+- **Product Management:** Create, update, and delete products.
+- **Product Search & Filters:** Search, sort, filter, and paginate products.
+- **Order Management:** View and manage customer orders and their statuses.
+- **Settings:** Customize dashboard preferences.
+- **Responsive Design:** Optimized for desktop, tablet, and mobile screens.
+- **Local Storage:** Persist supported application data in the browser.
+
+## 🛠️ Tech Stack
+
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
+![Vite](https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white)
+![Recharts](https://img.shields.io/badge/Recharts-22B5BF?style=for-the-badge)
+
 - React Router
-- Recharts
 - React Icons
-- Vite
+- Local Storage
 
-## Getting Started
+## ⚙️ Installation
 
 Clone the repository:
 
@@ -60,16 +67,15 @@ Build for production:
 npm run build
 ```
 
+## 👩‍💻 Developer
 
-## Live Preview
+**Zahra Abedi**
 
-Check out the deployed application:
+Front-End Developer
 
-https://zahra-admin-477w.vercel.app/
+- GitHub: [@zahrabedi82](https://github.com/zahrabedi82)
+- LinkedIn: [linkedin.com/in/zahraabedi82](https://www.linkedin.com/in/zahraabedi82/)
 
-![ZahraAdmin Dashboard](./screenshots/picture.png.webp)
 ---
 
-**Developed by Zahra Abedi**
-
-GitHub: https://github.com/zahrabedi82
+⭐ If you find this project interesting, feel free to explore the repository!
